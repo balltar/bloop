@@ -1,0 +1,17 @@
+seed,bits,actual_bits,flint_entry,method,malloc,realloc
+101,4,6,classical,old,957,399
+101,4,6,classical,new,155,3
+101,32,34,pernet_stein,old,946,1452
+101,32,34,pernet_stein,new,724,1413
+907,4,6,classical,old,907,393
+907,4,6,classical,new,155,3
+907,32,34,pernet_stein,old,915,1413
+907,32,34,pernet_stein,new,706,1398
+1723,4,6,classical,old,905,427
+1723,4,6,classical,new,159,3
+1723,32,34,pernet_stein,old,1016,1387
+1723,32,34,pernet_stein,new,763,1358
+3761,4,5,classical,old,981,431
+3761,4,5,classical,new,155,3
+3761,32,34,pernet_stein,old,908,1381
+3761,32,34,pernet_stein,new,695,1354

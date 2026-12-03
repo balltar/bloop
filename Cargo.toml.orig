@@ -1,0 +1,10 @@
+[package]
+name = "zzmat"
+version = "0.1.0"
+edition = "2024"
+default-run = "zzmat"
+
+[dependencies]
+rug = "1"
+[features]
+bench-profile = []
